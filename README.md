@@ -18,7 +18,7 @@ Frontshore is a React 19 + TypeScript + Vite starter that already includes the t
 
 ## Requirements
 
-- Node `v24.16.0` from [.nvmrc](./.nvmrc)
+- Node `v26.2.0` from [.nvmrc](./.nvmrc)
 - Corepack-enabled Yarn 4.15.0
 
 ## Getting Started
