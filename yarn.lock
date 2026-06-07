@@ -998,15 +998,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@mantine/modals@npm:^9.2.1":
-  version: 9.2.1
-  resolution: "@mantine/modals@npm:9.2.1"
+"@mantine/modals@npm:^9.3.0":
+  version: 9.3.0
+  resolution: "@mantine/modals@npm:9.3.0"
   peerDependencies:
-    "@mantine/core": 9.2.1
-    "@mantine/hooks": 9.2.1
+    "@mantine/core": 9.3.0
+    "@mantine/hooks": 9.3.0
     react: ^19.2.0
     react-dom: ^19.2.0
-  checksum: 10c0/188f29bad4ba99ececec79cd5987d669176605330e1cf8730048f6604ab902a3648890fb9db20d80b229788eb5f34d467a1901fdef1678bc07e5b048adf00891
+  checksum: 10c0/b9f314a702764e58aab7587a2028887c5edadfd2fa194a79912e7d39ba8fc090e1bb775b6561d0fca9a6545d528b843d57b3062a089849ed97804e7c945ff0d5
   languageName: node
   linkType: hard
 
@@ -4867,7 +4867,7 @@ __metadata:
     "@mantine/core": "npm:^9.2.1"
     "@mantine/form": "npm:^9.2.1"
     "@mantine/hooks": "npm:^9.2.1"
-    "@mantine/modals": "npm:^9.2.1"
+    "@mantine/modals": "npm:^9.3.0"
     "@mantine/notifications": "npm:^9.2.1"
     "@playwright/test": "npm:^1.60.0"
     "@rolldown/plugin-babel": "npm:^0.2.3"
